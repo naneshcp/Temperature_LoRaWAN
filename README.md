@@ -1,4 +1,6 @@
 # INTERFACING TEMPERATURE SENSOR WITH IOT CONTROLLER AND UPLOADING DATA TO THE CLOUD VIA LORAWAN
+## NAME : Naneshvaran C
+## REG.NO: 212224110038
 
 # AIM:
 To upload the temperature sensor value in the Things mate using Arduino controller.
